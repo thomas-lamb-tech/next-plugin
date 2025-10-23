@@ -1,11 +1,11 @@
-# .github/workflows/release.yml
+
 
 name: Release
 
 on:
   push:
     tags:
-      - "v*.*.*" # Trigger on version tags like v1.0.0
+      - "v*.*.*" 
 
 jobs:
   publish:
@@ -19,7 +19,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: "18" # Or specify another version if necessary
+          node-version: "18" 
 
       - name: Install pnpm
         run: |
